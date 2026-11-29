@@ -69,3 +69,17 @@ footer a { color: var(--blue); }
 /* Neutraliza os fundos brancos puros e mantém o contraste da paleta. */
 .modal-box { background: var(--paper); }
 .contact-row { border-color: var(--line); }
+
+/* CORRECAO RESPONSIVA: preserva a ordem natural dos blocos no mobile */
+@media (max-width: 850px) {
+  .profile { display: flex; flex-direction: column; }
+  .sidebar { order: 1; }
+  .main-content { display: block; order: 2; }
+  .hero, .rule, .section, .skills, footer { grid-row: auto; }
+}
+@media (max-width: 600px) {
+  .profile { display: flex; flex-direction: column; gap: 25px; }
+  .sidebar { display: flex; flex-direction: column; order: 1; }
+  .main-content { display: block; order: 2; }
+  .main-content > * { grid-row: auto; }
+}
