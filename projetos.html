@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | Marina Faria</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="shell projects-shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">MF<span>.</span></a>
+    <nav>
+      <a href="index.html">Sobre</a>
+      <a class="active" href="projetos.html">Projetos ↗</a>
+    </nav>
+    <a class="toplink" href="index.html#contato">
+      Vamos conversar ↗
+    </a>
+  </header>
+
+  <main>
+    <section class="projects-hero">
+      <p class="eyebrow">UM POUCO DO QUE EU CRIO</p>
+      <h1>
+        GELERIA DE<br>
+        <span>PROJETOS.</span>
+      </h1>
+      <a class="back" href="index.html">
+        ← VOLTAR AO PORTFÓLIO
+      </a>
+    </section>
+
+    <div class="filters">
+      <button class="active" data-filter="todos">Todos</button>
+      <button data-filter="roteiros">Roteiros & copy</button>
+      <button data-filter="social">Social media</button>
+      <button data-filter="identidade">Identidade visual</button>
+      <button data-filter="graficos">Materiais gráficos</button>
+    </div>
+
+
+    <div class="project-grid">
+      <button
+        class="project-card wide"
+        data-category="roteiros"
+        data-title="Roteiro para aplicativo"
+        data-type="Roteiros & copy"
+        data-description="Desenvolvimento de roteiro e estrutura de comunicação para apresentação de um aplicativo. 
+        O foco é organizar a mensagem, construir uma narrativa clara e orientar a experiência de quem conhece a solução."
+        data-role="Roteiro • Comunicação"
+        data-cover="https://placehold.co/1000x700/114B9A/F2F2F2?text=ROTEIRO+%2F+APP">
+        <span class="cover blue">
+          <small>01 — ROTEIRO / APP</small>
+          <b>ROTEIRO.</b>
+          <small>ROTEIROS & COPY</small>
+        </span>
+        <span class="project-title">
+          Roteiro para aplicativo <i>↗</i>
+        </span>
+      </button>
+
+      <!-- PROJETO 02: SOCIAL MEDIA -->
+      <button
+        class="project-card"
+        data-category="social"
+        data-title="Conteúdo para redes sociais"
+        data-type="Social media"
+        data-description="Planejamento e criação de conteúdo para redes sociais, incluindo ideias de publicações, textos, legendas e direcionamento visual."
+        data-role="Conteúdo • Legendas • Direção criativa"
+        data-cover="https://placehold.co/900x900/1AA6B7/F2F2F2?text=SOCIAL+MEDIA">
+        <span class="cover teal">
+          <small>02 — REDES</small>
+          <b>DESING<br>DE POST.</b>
+          <small>SOCIAL MEDIA</small>
+        </span>
+        <span class="project-title">
+          Conteúdo para redes <i>↗</i>
+        </span>
+      </button>
+
+
+      <!-- PROJETO 04: MATERIAIS GRÁFICOS -->
+      <button
+        class="project-card"
+        data-category="graficos"
+        data-title="Convites e materiais gráficos"
+        data-type="Materiais gráficos"
+        data-description="Desenvolvimento de peças gráficas com atenção à composição, tipografia, hierarquia das informações e identidade visual."
+        data-role="Design gráfico • Composição • Tipografia"
+        data-cover="https://placehold.co/900x900/F2F2F2/22223B?text=MATERIAL+GRAFICO">
+        <span class="cover light">
+          <small>04 — DESIGN</small>
+          <b>DETALHES<br>QUE MARCAM.</b>
+          <small>MATERIAIS GRÁFICOS</small>
+        </span>
+
+        <span class="project-title">
+          Convites e peças gráficas <i>↗</i>
+        </span>
+      </button>
+    </div>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <span>MARINA FARIA © 2026</span>
+    <a href="https://www.instagram.com/digitalgraces/"
+      target="_blank"
+      rel="noopener noreferrer">
+      CRIADO POR GRACES DIGITAL ↗
+    </a>
+  </footer>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="shade" data-close></div>
+  <section
+    class="modal-box"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle">
+    <button class="close" data-close aria-label="Fechar">
+      ×
+    </button>
+    <div class="modal-cover" id="modalCover"></div>
+    <div class="modal-text">
+      <small id="modalType"></small>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <b id="modalRole"></b>
+    </div>
+  </section>
+</div>
+<script src="js/projects.js"></script>
+
+</body>
+</html>
