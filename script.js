@@ -1,0 +1,3 @@
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');
+if(menu&&nav){menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')))}
+document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.cards article').forEach(card=>card.hidden=btn.dataset.filter!=='todos'&&card.dataset.kind!==btn.dataset.filter)}));

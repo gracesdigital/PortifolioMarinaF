@@ -1,0 +1,128 @@
+*{box-sizing:border-box}:root{--cream:#fff4e2;--paper:#fffaf1;--orange:#f04b2d;--coral:#ff704b;--pink:#f47b9d;--ink:#29233a;--line:#e9d1bd}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{text-decoration:none;color:inherit}header{height:78px;max-width:1400px;margin:auto;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font:900 28px 'Playfair Display';color:var(--orange);letter-spacing:-2px}.logo span{color:var(--pink)}nav{display:flex;gap:28px}nav a,header .top-cta{font-size:11px;font-weight:800;text-transform:uppercase}.top-cta,.btn{background:var(--orange);color:white;padding:13px 19px;border-radius:30px}.menu{display:none}.wrap{max-width:1320px;margin:auto;padding-left:5%;padding-right:5%}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:490px;padding-top:30px;padding-bottom:35px;overflow:hidden}.hero-text{z-index:2}.hero h1{font-size:clamp(65px,8vw,110px);line-height:.83;letter-spacing:-.08em;color:var(--orange);margin:25px 0}.hero h1 em,h2 em{font-family:'Playfair Display';color:var(--pink);letter-spacing:-.05em}.hero p{max-width:440px;line-height:1.7;color:#65554b}.btn{display:inline-block;font-size:11px;font-weight:900;margin-top:15px}.hero-visual{height:390px;position:relative}.pink-blob,.orange-blob{position:absolute;border-radius:48% 52% 50% 45%}.pink-blob{background:var(--pink);width:75%;height:84%;right:3%;top:3%;transform:rotate(-9deg)}.orange-blob{background:var(--orange);width:48%;height:52%;left:3%;bottom:0}.hero-photo{position:absolute;z-index:2;inset:7% 10% 4% 16%;border:10px solid var(--paper);border-radius:48% 48% 42% 42%;overflow:hidden;transform:rotate(3deg);box-shadow:0 16px 35px #6b2a2022}.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}.intro{display:grid;grid-template-columns:.8fr 1.2fr .8fr;gap:30px;background:var(--paper);border-radius:35px;padding-top:30px;padding-bottom:30px;margin-bottom:55px;align-items:center}.photo{height:250px;border-radius:22px;background:linear-gradient(140deg,var(--orange),var(--pink));position:relative;overflow:hidden;display:grid;place-content:center;text-align:center;color:white}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.photo strong{position:relative;z-index:1;font-size:20px;line-height:1.1;text-shadow:0 2px 10px #0008}.photo:has(img[src]) strong{display:none}.kicker,.section-head>div>small{font-weight:900;letter-spacing:.12em;color:var(--orange);font-size:11px}.intro h2{font-size:clamp(27px,3vw,40px);line-height:1.02;margin:10px 0 15px}.intro p{font-size:13px;line-height:1.7;color:#66564c}.signature{font:italic 24px 'Playfair Display'}.quick-contact{border-left:1px solid var(--line);padding-left:22px}.quick-contact>a{display:flex;flex-direction:column;gap:3px;padding:9px 0;border-bottom:1px solid var(--line)}.quick-contact>a:last-child{border:0}.quick-contact b{font-size:11px;color:var(--orange)}.quick-contact span{font-size:11px;color:#66564c;overflow-wrap:anywhere}.work{background:var(--orange);border-radius:35px;padding-top:32px;padding-bottom:35px;color:white;margin-bottom:18px}.section-head{display:flex;justify-content:space-between;align-items:end}.section-head>div>small{color:#ffe3d2}.section-head h2{font-size:clamp(30px,4vw,45px)}.section-head h2 em{color:#ffd3d9}.section-head>a{font-size:10px;font-weight:900;border:1px solid #ffffff88;border-radius:22px;padding:12px;margin-bottom:20px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filters button{background:transparent;border:1px solid #ffffff99;color:white;border-radius:22px;padding:8px 14px;font-weight:800;font-size:10px;cursor:pointer}.filters button.active,.filters button:hover{background:var(--cream);color:var(--orange)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.cards article{background:var(--paper);color:var(--ink);padding:9px;border-radius:17px}.cards article[hidden]{display:none}.art{height:185px;border-radius:12px;display:grid;place-content:center;text-align:center;position:relative;overflow:hidden}.art b{font-size:30px;line-height:.9;letter-spacing:-.06em}.art small{position:absolute;top:10px;left:12px}.art1{background:#f8c2a1;color:#c94329}.art2{background:#f5a2b0;color:#fff8e9}.art3{background:#ffce8b;color:#c94329}.art4{background:#f5dfbf;color:#a83280}.cards article>small{display:block;font-size:9px;color:var(--orange);font-weight:900;margin:12px 4px 4px}.cards h3{font-size:16px;margin:5px}.cards p{font-size:10px;margin:5px;color:#75645a}.note{font-size:9px;color:#ffe7dc}.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px;align-items:stretch}.services,.experience{border-radius:28px;padding:27px;background:#ffe8d4;min-width:0}.experience{background:#ffe7e0}.services h2,.experience h2{font-size:clamp(26px,3vw,38px);margin:10px 0 20px}.skills-intro{font-size:12px;color:#76665c;margin:-7px 0 20px}.skill-icons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.skill-item{min-height:105px;background:var(--paper);border-radius:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;padding:12px 6px}.skill-item b{font-size:11px}.brand-icon{height:39px;width:39px;border-radius:12px;background:var(--pink);color:white;display:grid;place-items:center;font-weight:900;font-size:22px}.brand-icon.canva{font-family:'Playfair Display';font-style:italic;background:#00a6c7}.brand-icon.ps{background:#173b69;color:#8bd8ff;font-size:17px}.brand-icon.insta{background:linear-gradient(135deg,#f47b9d,#a83280);font-size:29px}.brand-icon.figma{background:transparent;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:0;width:26px;height:39px}.figma i{display:block;width:13px;height:13px;background:#f47b9d}.figma i:nth-child(1){border-radius:8px 0 0 8px;background:#f47b9d}.figma i:nth-child(2){border-radius:0 8px 8px 0;background:#ff704b}.figma i:nth-child(3){border-radius:8px 0 0 8px;background:#a259ff}.figma i:nth-child(4){border-radius:50%;background:#1abcfe}.figma i:nth-child(5){border-radius:8px 0 8px 8px;background:#0acf83}.job{background:var(--paper);padding:20px;border-radius:18px;margin-top:18px;min-height:230px}.job small,.edu small,.languages>small{font-size:10px;font-weight:900;color:var(--pink);letter-spacing:.1em}.job h3{font-size:18px;margin:10px 0 5px}.job>b{color:var(--orange);font-size:13px}.job p{font-size:13px;line-height:1.7;color:#66564c;margin-top:16px}.education{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;padding-top:35px;padding-bottom:35px}.edu,.languages{background:var(--paper);padding:24px;border-radius:20px}.edu h2,.languages h2{font:900 clamp(27px,3vw,36px) 'Playfair Display';color:var(--orange);margin:8px 0 18px}.edu h3{font-size:16px;margin:0 0 7px}.edu p{font-size:12px;color:#66564c}.edu>b{display:inline-block;background:var(--pink);color:white;border-radius:20px;padding:7px 12px;font-size:10px}.language-row{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin:14px 0 7px}.language-row b{color:var(--orange)}.language-track{height:8px;background:#eadfd3;border-radius:10px;overflow:hidden}.language-track i{display:block;height:100%;background:var(--orange);border-radius:10px}.contact{background:var(--orange);border-radius:35px;padding-top:35px;padding-bottom:35px;display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-bottom:20px}.contact>div>small{color:white;font-weight:900;letter-spacing:.12em}.contact h2{font-size:clamp(42px,6vw,72px);color:var(--paper);line-height:.88}.contact h2 em{color:var(--pink)}.contact p{font-size:13px;color:white}.contact-box{background:var(--paper);border-radius:22px;padding:10px 20px;align-self:center}.contact-box>a{display:flex;flex-direction:column;padding:15px 0;border-bottom:1px solid var(--line);gap:5px}.contact-box>a:last-child{border:0}.contact-box b{font-size:10px;color:var(--orange)}.contact-box span{font-size:13px}footer{max-width:1320px;margin:auto;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px}footer small,footer>a:last-child{font-size:9px;font-weight:900;letter-spacing:.1em;color:#79665a}footer>a:last-child{color:var(--orange)}
+@media(max-width:850px){.intro{grid-template-columns:.8fr 1.2fr}.quick-contact{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:16px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.quick-contact>.kicker{grid-column:1/-1}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){header{height:65px;padding:0 5%}.menu{display:block;border:0;background:none;color:var(--orange);font-size:23px}nav{display:none;position:absolute;z-index:10;top:60px;left:5%;right:5%;background:var(--paper);padding:18px;border-radius:18px;flex-direction:column;box-shadow:0 10px 30px #44221122}nav.open{display:flex}.top-cta{font-size:9px;padding:10px 12px}.hero{display:block;padding-top:35px}.hero h1{font-size:clamp(58px,15vw,82px)}.hero-visual{height:290px;margin-top:25px}.hero-photo{inset:5% 13% 4% 16%}.intro{grid-template-columns:1fr;padding:22px;border-radius:25px;margin-bottom:25px}.photo{max-width:310px;width:100%;margin:auto}.quick-contact{grid-column:auto;grid-template-columns:1fr 1fr}.quick-contact>.kicker{grid-column:1/-1}.section-head{display:block}.section-head h2{font-size:32px}.section-head>a{display:inline-block;margin:0 0 15px}.work{border-radius:25px;padding:25px 5%}.art{height:145px}.art b{font-size:23px}.cards{gap:8px}.cards article{padding:7px}.cards h3{font-size:13px}.split{grid-template-columns:1fr}.services,.experience{padding:22px;border-radius:24px}.skill-icons{grid-template-columns:repeat(3,1fr)}.education{grid-template-columns:1fr;padding-top:25px;padding-bottom:25px}.contact{grid-template-columns:1fr;border-radius:25px;padding:25px 5%}.contact h2{font-size:47px}footer{flex-wrap:wrap;padding:20px 5%}footer small{width:100%;order:3}}
+
+/* AJUSTES V3: destaque do nome, habilidades uniformes e rodape inspirado na referencia */
+.hero h1{font-size:clamp(48px,6.4vw,88px);letter-spacing:-.075em;white-space:nowrap}
+.hero h1 em{font-family:'DM Sans',sans-serif;font-style:normal;font-size:.72em;letter-spacing:-.055em}
+.skill-item{min-height:112px;aspect-ratio:1.18 / 1}
+.brand-icon,.brand-icon.canva,.brand-icon.ps,.brand-icon.insta{width:46px;height:46px;border-radius:13px;background:var(--orange);color:#fff;font-family:'DM Sans',sans-serif;font-style:normal;font-size:22px;display:grid;place-items:center}
+.brand-icon.figma{width:46px;height:46px;background:var(--orange);border-radius:13px;display:grid;place-items:center;color:#fff;font-size:22px}
+.brand-icon.figma i{display:none}
+.contact{position:relative;background:transparent;color:var(--ink);border-radius:0;border-top:1px solid #e8cbbb;padding-top:38px;padding-bottom:28px;margin-bottom:0;display:grid;grid-template-columns:1fr 150px;grid-template-rows:auto auto;gap:15px 28px;align-items:center}
+.contact-heading{grid-column:1;grid-row:1}
+.contact-heading h2{font-size:clamp(38px,5vw,64px);line-height:.9;color:var(--orange);margin:0;letter-spacing:-.06em}
+.contact-heading .script-line{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(23px,3vw,34px);color:var(--pink);margin:4px 0 0}
+.sun-mark{grid-column:2;grid-row:1 / span 2;width:132px;height:132px;border-radius:50%;background:var(--orange);position:relative;justify-self:center;display:grid;place-items:center}
+.sun-mark:before{content:"";width:68px;height:68px;border-radius:50%;background:#ffe8c9;box-shadow:0 0 0 8px #ffffff35}
+.sun-mark:after{content:"✳";position:absolute;color:#fff4e2;font-size:88px;line-height:1;display:grid;place-items:center}
+.footer-links{grid-column:1;grid-row:2;display:flex;align-items:center;gap:clamp(12px,2vw,26px);flex-wrap:wrap}
+.footer-links a{display:flex;align-items:center;gap:7px;font-size:10px;font-weight:800;color:#6d5b51;overflow-wrap:anywhere}
+.contact-symbol{width:23px;height:23px;border-radius:50%;background:var(--paper);color:var(--orange);display:grid;place-items:center;font-size:14px;flex:0 0 auto}
+@media(max-width:620px){.hero h1{font-size:clamp(38px,10.3vw,62px);white-space:normal}.hero h1 em{font-size:.76em}.contact{grid-template-columns:1fr 90px;gap:12px;padding-top:28px;padding-bottom:24px}.sun-mark{width:82px;height:82px}.sun-mark:before{width:42px;height:42px;box-shadow:0 0 0 5px #ffffff35}.sun-mark:after{font-size:56px}.contact-heading h2{font-size:clamp(34px,9vw,48px)}.contact-heading .script-line{font-size:22px}.footer-links{gap:10px 14px}.footer-links a{font-size:9px}.contact-symbol{width:20px;height:20px}}
+/* MASCOTE DO RODAPÉ */
+.sun-mark {
+    width: 165px;
+    height: 165px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+.sun-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+/* REMOVE A ESTRELA ANTIGA DO RODAPÉ */
+.sun-mark::before,
+.sun-mark::after {
+    content: none !important;
+    display: none !important;
+}
+
+.sun-mark {
+    background: transparent !important;
+    border: none !important;
+}
+
+.sun-mark img {
+    position: relative;
+    z-index: 5;
+}
+/* HERO — manter o retrato vertical em todas as telas, seguindo a terceira referência */
+.hero-visual {
+  height: 470px;
+  min-width: 0;
+  position: relative;
+}
+.hero-photo {
+  inset: 2% 20% 2% 20%;
+  border: 9px solid var(--paper);
+  border-radius: 48% 48% 44% 44%;
+  transform: rotate(2deg);
+  overflow: hidden;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.pink-blob {
+  width: 68%;
+  height: 88%;
+  right: 7%;
+  top: 0;
+  transform: rotate(-10deg);
+}
+.orange-blob {
+  width: 48%;
+  height: 58%;
+  left: 2%;
+  bottom: 0;
+}
+
+/* Mobile: texto primeiro e retrato vertical centralizado logo abaixo, igual à referência */
+@media (max-width: 620px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 30px;
+    padding-bottom: 28px;
+  }
+  .hero-text {
+    width: 100%;
+  }
+  .hero-visual {
+    width: 100%;
+    max-width: 390px;
+    height: 370px;
+    margin: 24px auto 0;
+  }
+  .hero-photo {
+    inset: 3% 21% 3% 21%;
+    border-width: 8px;
+    border-radius: 49% 49% 44% 44%;
+  }
+  .hero-photo img {
+    object-position: center 35%;
+  }
+  .pink-blob {
+    width: 70%;
+    height: 88%;
+    right: 4%;
+    top: 0;
+  }
+  .orange-blob {
+    width: 50%;
+    height: 55%;
+    left: 1%;
+    bottom: 0;
+  }
+}
