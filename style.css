@@ -126,3 +126,196 @@
     bottom: 0;
   }
 }
+
+
+/* AJUSTES MOBILE V4 — hero lado a lado, habilidades sem overflow e mascote inteiro */
+@media (max-width: 620px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(118px, .82fr);
+    align-items: center;
+    gap: 8px;
+    padding: 28px 5% 30px;
+    overflow: hidden;
+  }
+
+  .hero-text {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .hero h1 {
+    white-space: normal;
+    font-size: clamp(27px, 8.2vw, 38px);
+    line-height: .96;
+    letter-spacing: -.075em;
+    margin: 8px 0 15px;
+    overflow-wrap: normal;
+  }
+
+  .hero h1 em {
+    display: inline-block;
+    font-size: .72em;
+    line-height: 1;
+    letter-spacing: -.06em;
+  }
+
+  .hero p {
+    font-size: clamp(11px, 3.2vw, 13px);
+    line-height: 1.55;
+    margin: 0;
+  }
+
+  .hero .btn {
+    font-size: 9px;
+    padding: 11px 13px;
+    margin-top: 13px;
+    white-space: nowrap;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    height: clamp(205px, 61vw, 265px);
+    margin: 0;
+  }
+
+  .hero-photo {
+    inset: 4% 13% 4% 13%;
+    border-width: 6px;
+    border-radius: 49% 49% 44% 44%;
+  }
+
+  .hero-photo img {
+    object-position: center 35%;
+  }
+
+  .pink-blob {
+    width: 75%;
+    height: 88%;
+    right: 1%;
+    top: 0;
+  }
+
+  .orange-blob {
+    width: 53%;
+    height: 54%;
+    left: 0;
+    bottom: 0;
+  }
+
+  /* Mantém as caixas de habilidades dentro do painel */
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .services,
+  .experience {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .skill-icons {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .skill-item {
+    width: 100%;
+    min-width: 0;
+    min-height: 112px;
+    aspect-ratio: 1 / 1;
+    padding: 10px 6px;
+  }
+
+  /* Rodapé: reserva espaço real para a ilustração e não corta a personagem */
+  .contact {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(105px, 34%);
+    grid-template-rows: auto auto;
+    gap: 14px 8px;
+    padding: 28px 5% 24px;
+    overflow: visible;
+  }
+
+  .contact-heading {
+    min-width: 0;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(29px, 8vw, 40px);
+    overflow-wrap: anywhere;
+  }
+
+  .contact-heading .script-line {
+    font-size: clamp(17px, 5vw, 22px);
+  }
+
+  .sun-mark {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    max-width: 145px;
+    aspect-ratio: 1 / 1.25;
+    justify-self: end;
+    align-self: center;
+    overflow: visible;
+  }
+
+  .sun-mark img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  .footer-links {
+    grid-column: 1;
+    grid-row: 2;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .footer-links a {
+    max-width: 100%;
+    font-size: 9px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Telas bem estreitas: mantém duas colunas sem esmagar o texto */
+@media (max-width: 380px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(108px, .78fr);
+    gap: 5px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .hero p {
+    font-size: 10.5px;
+  }
+
+  .hero-visual {
+    height: 205px;
+  }
+
+  .contact {
+    grid-template-columns: minmax(0, 1fr) 100px;
+  }
+}
